@@ -1,0 +1,13 @@
+/* 1. Structural CSS (Required for the Gantt to function) */
+@import "@bryntum/gantt/gantt.css";
+
+/* 2. Theme CSS (The new name for the Stockholm theme) */
+@import "@bryntum/gantt/stockholm-light.css";
+
+/* Ensure the chart takes up the whole screen */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

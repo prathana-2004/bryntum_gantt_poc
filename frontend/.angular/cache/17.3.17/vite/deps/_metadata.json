@@ -1,0 +1,34 @@
+{
+  "hash": "27f4e07f",
+  "configHash": "63e61fd9",
+  "lockfileHash": "6c07150d",
+  "browserHash": "644b7aa2",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "140e08c6",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "4f0054e2",
+      "needsInterop": false
+    },
+    "@bryntum/gantt-angular": {
+      "src": "../../../../../node_modules/@bryntum/gantt-angular/fesm2015/bryntum-gantt-angular.js",
+      "file": "@bryntum_gantt-angular.js",
+      "fileHash": "9cd10cde",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-ZTZMMS4L": {
+      "file": "chunk-ZTZMMS4L.js"
+    },
+    "chunk-TBQDTMHW": {
+      "file": "chunk-TBQDTMHW.js"
+    }
+  }
+}
